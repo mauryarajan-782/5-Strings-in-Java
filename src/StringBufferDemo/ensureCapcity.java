@@ -7,7 +7,7 @@ public class ensureCapcity {
 		StringBuffer sb=new StringBuffer("Deepak");
 		System.out.println(sb.capacity());								//22
 		sb.ensureCapacity(100);
-		System.out.println(sb.capacity());
+		System.out.println(sb.capacity());								//100
 	}
 
 }
