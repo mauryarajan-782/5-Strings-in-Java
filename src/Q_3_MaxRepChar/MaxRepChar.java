@@ -1,6 +1,6 @@
-package Q_3_MsxRepChar;
+package Q_3_MaxRepChar;
 
-public class MsxRepChar {
+public class MaxRepChar {
 
 	public static void main(String[] args) {
 		
@@ -8,7 +8,9 @@ public class MsxRepChar {
 //		String s="this is demo";							//maximum repeated character is i
 		String s="this is demo abc xyz";					//maximum repeated character is  
 		s=s.replaceAll("\\s","");							//maximum repeated character is i
-		System.out.println(s);
+		System.out.println(s);								//thisisdemoabcxyz
+															//maximum repeated character is i
+		
 		
 		
 		int[] arr=new int[127];
